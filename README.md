@@ -1,96 +1,37 @@
-# Hey There
+# Hi, I'm Jack. I build AI tools that help engineers ship
 
-- 📰 &nbsp; I work as a software architect at Expel
-- 📻 &nbsp; Ask me about radio dramas. What I'm listening to:
-  [The Mysterious Affair At Styles](https://www.audible.com/pd/The-Mysterious-Affair-at-Styles-Audiobook/B0DJC1T9VG)
-- 😄 &nbsp; Pronouns: he/him
+I'm a software architect at Expel, building a Claude Code software factory with
+tests and evals that help AI reviews improve over time. I got started with
+hackathons, and I still enjoy demos and proofs of concept.
 
-## :zap: Experience
+## What I've built
 
-### Software Architect
+- **[YNAB client](https://ynab-client.vercel.app/)**: chat with your budget and
+  get charts, cards, and tables back. Generative UI with Next.js, React,
+  TypeScript, and Claude.
+  [Code](https://github.com/JackHowa/ynab-client)
+- **[Ember to React cheat sheet](https://ember-to-react.netlify.app/)**: a
+  searchable guide with interactive examples for teams moving to React.
+  [Code](https://github.com/JackHowa/ember-react-cheatsheet)
+- **[AI React migration](https://github.com/JackHowa/ai-react-ember)**: codemods
+  that use Vertex AI to move an Ember app to React one component at a time.
+  [Demo video](https://www.youtube.com/watch?v=JPtng2eFAZc)
 
-**Expel**
-*Oct 2026 - Present*
+## At work
 
-### Principal Software Engineer
+- Optimized Elasticsearch and migrated its data, cutting spend 66%
+- Architected MCP servers with generative UI
+- Built design systems at Expel and The Washington Post (Arc XP)
+- Claude Certified Architect, Anthropic, 2026
 
-**Expel**
-*Feb 2024 - Oct 2026*
+## How I work
 
-### Senior Software Engineer
+Communication is key. I have a journalism degree, and I like making complex
+things clear.
 
-**Expel**
-*Oct 2022 - Feb 2024*
+## Find me
 
-- Create and maintain a themeable design system with React and TypeScript, along
-with TS-In-CSS style library Vanilla Extract
+[Website](https://jackhowa.com/) ·
+[LinkedIn](https://www.linkedin.com/in/jackhowa)
 
-### Senior Full Stack Software Engineer
-
-**Arc XP**
-*Jan 2022 - October 2022*
-
-- Pair-program with peers and junior developers
-- Architect design system with documentation and tutorials for best practices
-- Maintain and document ownership of previous responsibilities
-
-### Full Stack Software Engineer
-
-**Arc XP**
-*Feb 2020 - Jan 2022 : 2 yrs*
-
-- Collaborate with team members in designing state of the art Theme based websites
-in React.js
-- Support existing highly-scalable backend services and applications within AWS
-- Own responsibility for running applications using CI/CD practices such as
-automated builds, deployments and tests
-
-### Senior Software Engineer
-
-**Haas Alert**
-*Oct 2019 - Jan 2020 : 4 mos*
-
-- Scaled data handling in app 10x for a larger userbase
-- Mentored other developers on best practices in Electron and React
-
-### Software Engineer
-
-**Haas Alert**
-*May 2019 - Oct 2019 : 6 mos*
-
-- Utilized React to create an engaging map app for emergency clients
-- Communicated with clients to develop new features
-
-### Software Engineer
-
-**Origin Investments**
-*May 2019 - April 2019 : 1 yr*
-
-- Solved front-end accessibility issues in React Native and React apps
-
-### Full Stack Developer
-
-**Realnets**
-*Sep 2017 - May 2018 : 9 mos*
-
-- Created cutting-edge solutions for start-ups with React
-
-## :books: Education
-
-### Dev Bootcamp
-
-**Software Engineering**
-*2017*
-
-### University of Missouri-Columbia
-
-**BJ, Convergence Journalism**
-*2012 - 2016*
-
-## Contact
-
-| | |
-|:----:|:---:|
-|:octocat: GitHub | [jackhowa](https://github.com/jackhowa/)|
-
-:us: U.S. Citizen
+Scottsdale, Arizona · he/him · U.S. citizen · Ask me about radio dramas
