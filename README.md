@@ -26,8 +26,12 @@ hackathons, and I still enjoy demos and proofs of concept.
 
 ## How I work
 
-Communication is key. I have a journalism degree, and I like making complex
-things clear.
+Tell people you studied journalism and they picture typewriters and top hats.
+I was already keeping blogs and contributing code. Then Dev Bootcamp taught me
+how to work well with a team and product folks.
+
+I still love diving deep into a topic, then explaining it to technical and
+nontechnical audiences.
 
 ## Find me
 
